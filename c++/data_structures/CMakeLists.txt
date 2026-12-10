@@ -1,0 +1,7 @@
+add_subdirectory(DynamicArray)
+add_subdirectory(SinglyLinkedList)
+add_subdirectory(DoublyLinkedList)
+add_subdirectory(Stack)
+add_subdirectory(Queue)
+add_subdirectory(HashSet)
+add_subdirectory(RBtree)
